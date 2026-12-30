@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://enzog-create.github.io/studio-rayton/sitemap.xml
+Sitemap: https://studiorayton.com/sitemap.xml

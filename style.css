@@ -1,7 +1,7 @@
 /* Studio Rayton. Signature : la jambe du R, une porte d'où sort la lumière.
    Elle devient le biais des étiquettes, des boutons et le rayon du pied de page. */
-@font-face{font-family:Gloock;src:url(/studio-rayton/fonts/gloock.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Jost;font-weight:100 900;src:url(/studio-rayton/fonts/jost.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Gloock;src:url(/fonts/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:100 900;src:url(/fonts/jost.woff2) format("woff2");font-display:swap}
 :root{color-scheme:dark;--nuit:#211912;--nuit2:#2d2219;--creme:#f8f1e4;--creme2:#eee3d0;--lampe:#f0b65a;--brique:#9a4120;--sable:#c3b39e;--terre:#6a5848;--marge:clamp(18px,4vw,64px);--biais:14px}
 *{box-sizing:border-box;min-width:0}
 html{background:#1b1510;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
